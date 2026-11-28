@@ -65,8 +65,8 @@ body{min-height:100vh;min-height:var(--tg-viewport-stable-height,100dvh);padding
 /* Neverest deep navy + ice blue visual system */
 :root{
   color-scheme:dark;
-  --blue:#252b36;
-  --deep:#1d222c;
+  --blue:#91aaff;
+  --deep:#536fad;
   --yellow:#91aaff;
   --red:#e16b70;
   --ink:#f4f7ff;
@@ -137,7 +137,7 @@ h1{color:#f4f7ff}
 <body>
 <header class="topbar">
   <nav class="nav">
-    <div class="brand"><img id="brandLogo" alt="لوگوی نورست | NEVEREST"><div><strong>گروه آموزشی نورست</strong><small>گزارش‌یار دانش‌آموز</small></div></div>
+    <div class="brand"><img id="brandLogo" alt="لوگوی نورست | NEVEREST"><div><strong>نورست</strong><small>NEVEREST · گزارش‌یار دانش‌آموز</small></div></div>
     <div class="nav-tag">دفتر ثبت مطالعهٔ روزانه</div>
   </nav>
   <div class="hero">
@@ -363,7 +363,7 @@ h1{color:#f4f7ff}
     canvas.width=1080; canvas.height=height;
     const c=canvas.getContext('2d');
     c.fillStyle='#08142f'; c.fillRect(0,0,1080,height);
-    // Subtle geometric shapes in the charcoal and gold palette.
+    // Subtle geometric shapes in the Neverest navy and blue palette.
     c.save(); c.globalAlpha=.12; c.fillStyle='#91aaff'; c.beginPath(); c.moveTo(0,0); c.lineTo(330,0); c.lineTo(0,300); c.closePath(); c.fill(); c.beginPath(); c.moveTo(1080,160); c.lineTo(1080,560); c.lineTo(800,560); c.closePath(); c.fill(); c.restore();
     lightning(c,965,90,2.7,'#91aaff'); lightning(c,55,height-170,2.1,'#6886d6');
     roundedRect(c,34,32,1012,height-64,38,'#101e42','#304777',2);
@@ -371,8 +371,9 @@ h1{color:#f4f7ff}
     roundedRect(c,54,52,972,228,30,'#162752',null);
     c.save(); c.globalAlpha=.16; c.fillStyle='#91aaff'; c.beginPath(); c.moveTo(560,52); c.lineTo(730,52); c.lineTo(650,280); c.lineTo(480,280); c.closePath(); c.fill(); c.restore();
     lightning(c,875,77,1.7,'#91aaff');
-    // Standalone transparent logo: no enclosing square or circle.
-    if (logo.complete && logo.naturalWidth) { c.drawImage(logo,58,63,208,197); }
+    // Keep the original 2:1 mark ratio and give the navy logo a white field.
+    roundedRect(c,58,70,224,122,18,'#ffffff',null);
+    if (logo.complete && logo.naturalWidth) { c.drawImage(logo,72,84,196,94); }
     text(c,'NEVEREST',976,98,24,'#b7c6e8',800,'right');
     text(c,'نورست',976,159,66,'#dce6ff',900,'right');
     text(c,'گزارش کار روزانه',976,222,29,'#f4f7ff',800,'right');
@@ -424,7 +425,7 @@ h1{color:#f4f7ff}
     const footerY=height-104;
     roundedRect(c,62,footerY,956,62,17,'#162752',null);
     lightning(c,91,footerY+10,1.05,'#91aaff');
-    text(c,'گروه آموزشی نورست',540,footerY+31,23,'#f4f7ff',900,'center');
+    text(c,'نورست | NEVEREST',540,footerY+31,23,'#f4f7ff',900,'center');
     text(c,'گزارش‌یار نورست',1000,height-54,13,'#a5b9ee',700,'right');
     lastBlob=null;
     if (previewImageUrl) { URL.revokeObjectURL(previewImageUrl); previewImageUrl=null; }
