@@ -1,2 +1,2 @@
-# vanet-telegram-miniapp
-اپ دریافت گزارش کار وانت بر بستر تلگرام
+# Neverest Daily Study Report
+اپ دریافت گزارش کار نورست بر بستر تلگرام | NEVEREST
