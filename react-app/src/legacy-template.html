@@ -1,0 +1,54 @@
+
+<header class="topbar">
+  <nav class="nav">
+    <div class="brand"><img id="brandLogo" alt="لوگوی نورست | NEVEREST"><div><strong>نورست</strong><small>NEVEREST · گزارش‌یار دانش‌آموز</small></div></div>
+    <div class="nav-tag">دفتر ثبت مطالعهٔ روزانه</div>
+  </nav>
+  <div class="hero">
+    <div><span class="eyebrow">● مخصوص مسیر کنکور</span><h1>تلاش امروزت رو<br>به تصویر بکش!</h1><p>گزارش مطالعه‌ات رو وارد کن؛ تصویر مرتب و اختصاصی نورست رو بساز و برای پشتیبان یا گروه آموزشی بفرست.</p></div>
+    <div class="hero-stamp" aria-hidden="true"><img id="heroLogo" alt=""></div>
+  </div>
+</header>
+<main>
+<div class="workspace">
+  <section class="panel form-panel" aria-labelledby="formHeading">
+    <div class="panel-head"><div><h2 id="formHeading">اطلاعات گزارش</h2><p>اطلاعاتت رو به‌ترتیب وارد کن؛ در پایان تصویر گزارش رو می‌سازیم.</p></div><div class="step-mark">۰۱</div></div>
+    <div class="form-body">
+      <div class="workflow-note"><div class="liquid-workflow-glass" data-liquid-glass-slot="workflow-note" data-glass-host aria-hidden="true"></div><span class="workflow-icon">۱</span><div><strong>اول اطلاعاتت، بعد درس‌ها و جمع‌بندی</strong>در پایان، تصویر آمادهٔ ارسال رو می‌بینی. فیلدهای ستاره‌دار رو حتماً پر کن.</div></div>
+      <h3 class="section-label">مشخصات دانش‌آموز</h3>
+      <div class="field-grid">
+        <div class="field"><label for="studentName">نام و نام خانوادگی *</label><input id="studentName" maxlength="60" placeholder="مثلاً آوا محمدی" autocomplete="name" required></div>
+        <div class="field"><label for="reportDate">تاریخ گزارش شمسی *</label><div class="date-entry"><input id="reportDate" type="text" inputmode="numeric" maxlength="10" placeholder="۱۴۰۵/۰۸/۰۷" autocomplete="off" required aria-describedby="dateHelp"><span class="liquid-button-slot" data-liquid-button-slot="button-0"></span></div><div class="helper" id="dateHelp">مثلاً ۱۴۰۵/۰۸/۰۷ (سال/ماه/روز)</div></div>
+      </div>
+      <div class="field-grid three">
+        <div class="field"><label for="studentGrade">پایه / وضعیت</label><select id="studentGrade"><option value="دهم">دهم</option><option value="یازدهم">یازدهم</option><option value="دوازدهم" selected>دوازدهم</option><option value="فارغ‌التحصیل / پشت‌کنکوری">فارغ‌التحصیل / پشت‌کنکوری</option><option value="سایر">سایر</option></select></div>
+        <div class="field"><label for="studentField">رشته</label><select id="studentField"><option value="تجربی">تجربی</option><option value="ریاضی">ریاضی</option><option value="انسانی">انسانی</option><option value="هنر">هنر</option><option value="زبان">زبان</option><option value="عمومی / سایر">عمومی / سایر</option></select></div>
+        <div class="field"><label for="wakeTime">ساعت بیدارشدن *</label><input id="wakeTime" type="time" value="07:00" required aria-describedby="wakeHelp"><div class="helper" id="wakeHelp">زمانی که امروز از خواب بیدار شدی</div></div>
+      </div>
+      <div class="divider"></div>
+      <h3 class="section-label">درس‌های مطالعه‌شده</h3>
+      <div id="lessonList" class="lesson-list"></div>
+      <span class="liquid-button-slot" data-liquid-button-slot="button-1"></span>
+      <div class="divider"></div>
+      <h3 class="section-label">جمع‌بندی روز</h3>
+      <div class="field-grid">
+        <div class="field"><label for="focusLevel">تمرکز امروز</label><select id="focusLevel"><option value="1">۱ از ۵ · خیلی کم</option><option value="2">۲ از ۵ · کم</option><option value="3" selected>۳ از ۵ · معمولی</option><option value="4">۴ از ۵ · خوب</option><option value="5">۵ از ۵ · عالی</option></select></div>
+        <div class="field"><label for="mood">حال‌وهوای امروز</label><select id="mood"><option value="پرانرژی">پرانرژی ⚡</option><option value="معمولی" selected>معمولی 🙂</option><option value="خسته">خسته 😴</option><option value="نیازمند جبران">نیازمند جبران 🎯</option></select></div>
+      </div>
+      <div class="field"><label for="dailyNotes">توضیحات تکمیلی / برنامهٔ فردا</label><textarea id="dailyNotes" maxlength="550" placeholder="مثلاً: در زیست تست‌های ژنتیک نیاز به مرور دارم. فردا آزمونک ریاضی می‌زنم..."></textarea><div class="helper">یادداشتت روی تصویر گزارش نمایش داده می‌شه.</div></div>
+      <div class="form-actions"><span class="liquid-button-slot" data-liquid-button-slot="button-2"></span><span class="liquid-button-slot" data-liquid-button-slot="button-3"></span></div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+  <section class="panel preview-panel" id="previewPanel" aria-labelledby="previewHeading">
+    <div class="panel-head"><div class="preview-head"><div><h2 id="previewHeading">گزارشت آماده‌ست!</h2><p>نگاهی بنداز و تصویر رو برای پشتیبان یا نورست بفرست.</p></div></div><span class="live-pill">مرحلهٔ آخر</span></div>
+    <div class="preview-caption">تصویر نهایی همین‌جاست؛ برای ارسال، دانلود یا اشتراک‌گذاری رو انتخاب کن.</div>
+    <div id="previewStatus" class="status" role="status" aria-live="polite"></div>
+    <div class="preview-wrap"><canvas id="reportCanvas" width="1080" height="1350" aria-label="پیش‌نمایش تصویر گزارش کار روزانه"></canvas><img id="reportImageView" alt="تصویر نهایی گزارش؛ برای ذخیره می‌توانی روی آن چند لحظه نگه داری" draggable="true"></div>
+    <div class="preview-actions"><span class="liquid-button-slot" data-liquid-button-slot="button-4"></span><span class="liquid-button-slot" data-liquid-button-slot="button-5"></span></div>
+    <p class="hint" id="previewHint">برای ذخیرهٔ عکس، «دانلود JPEG» رو بزن؛ برای فرستادن مستقیم به پیام‌رسان، «اشتراک‌گذاری» رو انتخاب کن.</p>
+  </section>
+</div>
+</main>
+<div class="footer-note"><span><strong>نورست | NEVEREST</strong></span></div>
+
